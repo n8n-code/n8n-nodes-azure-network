@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevAzureNetwork",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-network"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-network?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
